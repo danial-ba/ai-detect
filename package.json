@@ -1,0 +1,40 @@
+{
+  "name": "ai-video-detector",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "nuxt": "^4.4.2",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.3"
+  },
+  "packageManager": "pnpm@9.7.0+sha512.dc09430156b427f5ecfc79888899e1c39d2d690f004be70e05230b72cb173d96839587545d09429b55ac3c429c801b4dc3c0e002f653830a420fa2dd4e3cf9cf",
+  "devDependencies": {
+    "@samrum/vite-plugin-web-extension": "^5.1.1",
+    "@unocss/nuxt": "^66.6.7",
+    "@vueuse/core": "^14.2.1",
+    "vite": "^8.0.1"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "8.0.1",
+      "glob": "^13.0.0"
+    },
+    "peerDependencyRules": {
+      "ignoreListing": [
+        "@samrum/vite-plugin-web-extension",
+        "@nuxt/devtools",
+        "vite-plugin-inspect",
+        "vite-plugin-vue-tracer"
+      ]
+    }
+  }
+}
